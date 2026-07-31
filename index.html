@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>kamrul Islam— Frontend Web Developer</title>
+
+  <!-- Bootstrap 5 CSS (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <!-- Google Fonts: Sora (display), Inter (body), JetBrains Mono (code/labels) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+
+  <!-- Custom stylesheet (separate file, as requested) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ============================================================
+     BACKGROUND — ambient 3D gradient orbs sitting behind the glass
+     ============================================================ -->
+  <div class="bg-scene" aria-hidden="true">
+    <div class="orb orb-violet"></div>
+    <div class="orb orb-cyan"></div>
+    <div class="orb orb-pink"></div>
+    <div class="grid-floor"></div>
+  </div>
+
+  <!-- ============================================================
+     NAVBAR
+     ============================================================ -->
+  <nav class="navbar navbar-expand-lg fixed-top glass-nav">
+    <div class="container">
+      <a class="navbar-brand brand-mark" href="#hero">
+        <span class="brand-bracket">&lt;</span>kamrul<span class="brand-bracket">/&gt;</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+        <ul class="navbar-nav gap-lg-2 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Stack</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Work</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Path</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-glass-outline btn-sm" href="#contact">Let's talk</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+     HERO SECTION — signature 3D tilting glass terminal
+     ============================================================ -->
+  <section id="hero" class="hero-section">
+    <div class="container">
+      <div class="row align-items-center min-vh-100 py-5">
+
+        <!-- Hero copy -->
+        <div class="col-lg-6 order-2 order-lg-1" data-reveal>
+          <span class="eyebrow"><i class="bi bi-terminal"></i> Frontend Web Developer</span>
+          <h1 class="hero-title">I build interfaces<br>that feel <span class="text-gradient">inevitable.</span></h1>
+          <p class="hero-lead">
+            Based in Dhaka, Bangladesh — I turn dense product requirements into
+            fast, accessible, pixel-honest UI. Four years of shipping React and
+            vanilla-JS front ends for teams who care about the last 5%.
+          </p>
+          <div class="d-flex flex-wrap gap-3 mt-4">
+            <a href="#projects" class="btn btn-glass-primary btn-lg">View my work <i
+                class="bi bi-arrow-down-right"></i></a>
+            <a href="#contact" class="btn btn-glass-outline btn-lg">Hire me</a>
+          </div>
+          <div class="d-flex gap-4 mt-5 hero-stats">
+            <div><span class="stat-num">20+</span><span class="stat-label">Projects shipped</span></div>
+            <div><span class="stat-num">2yrs</span><span class="stat-label">In production UI</span></div>
+            <div><span class="stat-num">5</span><span class="stat-label">Teams collaborated with</span></div>
+          </div>
+        </div>
+
+        <!-- Signature element: 3D tilt glass terminal card -->
+        <div class="col-lg-6 order-1 order-lg-2 mb-5 mb-lg-0" data-reveal>
+          <div class="tilt-wrap">
+            <div class="glass-card terminal-card" id="tiltCard">
+              <div class="terminal-topbar">
+                <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+                <span class="terminal-title">kamrul@portfolio ~ zsh</span>
+              </div>
+              <pre
+                class="terminal-body"><code><span class="tk-muted">1</span>  <span class="tk-key">const</span> <span class="tk-var">developer</span> <span class="tk-op">=</span> 
+              <span class="tk-str"><img style="height: 220px; padding:0; text-align: center;" src="Picsart_26-07-31_12-42-30-334.png" alt=""></span>
+<span class="tk-muted">2</span>    <span class="tk-prop">name</span><span class="tk-op">:</span> <span class="tk-str">"kamrul Islam"</span>
+<span class="tk-muted">4</span>    <span class="tk-prop">stack</span><span class="tk-op">:</span> [<span class="tk-str">"React"</span>, <span class="tk-str">"JS"</span>, <span class="tk-str">"CSS3"</span>],
+<span class="tk-muted">5</span>    <span class="tk-prop">focus</span><span class="tk-op">:</span> <span class="tk-str">"pixels + performance"</span>,
+<span class="tk-muted">6</span>    <span class="tk-prop">available</span><span class="tk-op">:</span> <span class="tk-bool">true</span>
+<span class="tk-muted">7</span>  };
+<span class="tk-muted">8</span>  <span class="tk-comment">// building for the web since 2024</span><span class="cursor-blink">▌</span></code></pre>
+              <div class="glass-shine"></div>
+            </div>
+            <div class="floating-chip chip-1"><i class="bi bi-filetype-html"></i> HTML5</div>
+            <div class="floating-chip chip-2"><i class="bi bi-filetype-css"></i> CSS3</div>
+            <div class="floating-chip chip-3"><i class="bi bi-braces"></i> React</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <a href="#about" class="scroll-cue" aria-label="Scroll to About">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ============================================================
+     ABOUT SECTION
+     ============================================================ -->
+  <section id="about" class="section-pad">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+
+        <div class="col-lg-5" data-reveal>
+          <span class="section-eyebrow">>About</span>
+          <h2 class="section-title">Detail-obsessed,<br>deadline-reliable.</h2>
+          <p class="section-text">
+            I'm a frontend developer who treats a design file as a contract, not
+            a suggestion. My job is to close the gap between what a mockup
+            promises and what a browser actually renders — across devices,
+            connections and screen readers.
+          </p>
+          <p class="section-text">
+            Outside of client work, I maintain a small library of accessible
+            UI primitives and write about CSS layout edge cases.
+          </p>
+          <div class="d-flex gap-4 mt-4">
+            <a href="#" class="link-underline"><i class="bi bi-github"></i> GitHub</a>
+            <a href="#" class="link-underline"><i class="bi bi-linkedin"></i> LinkedIn</a>
+            <a href="#" class="link-underline"><i class="bi bi-file-earmark-arrow-down"></i> Resume</a>
+          </div>
+        </div>
+
+        <div class="col-lg-7" data-reveal>
+          <div class="row g-4">
+            <div class="col-sm-6">
+              <div class="glass-card info-card">
+                <i class="bi bi-lightning-charge-fill info-icon"></i>
+                <h5>Performance-first</h5>
+                <p>Lighthouse 90+ is the floor, not the goal. I budget every kilobyte that ships to the client.</p>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="glass-card info-card">
+                <i class="bi bi-universal-access info-icon"></i>
+                <h5>Accessible by default</h5>
+                <p>Semantic markup, keyboard flows and screen-reader testing baked into every build, not bolted on.</p>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="glass-card info-card">
+                <i class="bi bi-grid-3x3-gap-fill info-icon"></i>
+                <h5>Design-system minded</h5>
+                <p>I turn one-off screens into reusable tokens and components so teams ship faster after I leave.</p>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="glass-card info-card">
+                <i class="bi bi-people-fill info-icon"></i>
+                <h5>Easy to work with</h5>
+                <p>Async-friendly, writes things down, and tells you early when a scope won't fit the timeline.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+     SKILLS / STACK SECTION
+     ============================================================ -->
+  <section id="skills" class="section-pad section-alt">
+    <div class="container">
+      <div class="text-center mb-5" data-reveal>
+        <span class="section-eyebrow">Stack</span>
+        <h2 class="section-title">Tools I reach for.</h2>
+        <p class="section-text mx-auto" style="max-width:560px">
+          Not a list of every logo I've clicked once — the stack I'm actually
+          fluent in, grouped by where it sits in the build.
+        </p>
+      </div>
+
+      <div class="row g-4">
+
+        <div class="col-md-4" data-reveal>
+          <div class="glass-card skill-card h-100">
+            <span class="skill-group-label">Core</span>
+            <div class="skill-bars">
+              <div class="skill-row"><span>HTML5</span>
+                <div class="bar">
+                  <div style="width:96%"></div>
+                </div>
+              </div>
+              <div class="skill-row"><span>CSS3 / Sass</span>
+                <div class="bar">
+                  <div style="width:94%"></div>
+                </div>
+              </div>
+              <div class="skill-row"><span>JavaScript (ES6+)</span>
+                <div class="bar">
+                  <div style="width:92%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4" data-reveal>
+          <div class="glass-card skill-card h-100">
+            <span class="skill-group-label">Frameworks</span>
+            <div class="skill-bars">
+              <div class="skill-row"><span>React</span>
+                <div class="bar">
+                  <div style="width:93%"></div>
+                </div>
+              </div>
+              <div class="skill-row"><span>Bootstrap 5</span>
+                <div class="bar">
+                  <div style="width:90%"></div>
+                </div>
+              </div>
+              <div class="skill-row"><span>Tailwind CSS</span>
+                <div class="bar">
+                  <div style="width:88%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4" data-reveal>
+          <div class="glass-card skill-card h-100">
+            <span class="skill-group-label">Tooling</span>
+            <div class="skill-bars">
+              <div class="skill-row"><span>Git / GitHub</span>
+                <div class="bar">
+                  <div style="width:95%"></div>
+                </div>
+              </div>
+              <div class="skill-row"><span>Vite / Webpack</span>
+                <div class="bar">
+                  <div style="width:85%"></div>
+                </div>
+              </div>
+              <div class="skill-row"><span>Figma → Code</span>
+                <div class="bar">
+                  <div style="width:91%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+     PROJECTS SECTION
+     ============================================================ -->
+  <section id="projects" class="section-pad">
+    <div class="container">
+      <div class="d-flex flex-wrap justify-content-between align-items-end mb-5" data-reveal>
+        <div>
+          <span class="section-eyebrow">03 / Selected work</span>
+          <h2 class="section-title mb-0">Things I've shipped.</h2>
+        </div>
+        <p class="section-text mb-0" style="max-width:360px">A few projects that show range — from marketing sites to
+          data-heavy dashboards.</p>
+      </div>
+
+      <div class="row g-4">
+
+        <div class="col-lg-4 col-md-6" data-reveal>
+          <div class="glass-card project-card h-100">
+            <div class="project-thumb thumb-1"><i class="bi bi-cart4"></i></div>
+            <div class="project-body">
+              <span class="project-tag">E-commerce</span>
+              <h5>Norra — Storefront UI</h5>
+              <p>Headless storefront with cart, filters and checkout built for sub-second interaction on 3G.</p>
+              <div class="project-stack">
+                <span>React</span><span>Next.js</span><span>Stripe</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6" data-reveal>
+          <div class="glass-card project-card h-100">
+            <div class="project-thumb thumb-2"><i class="bi bi-bar-chart-line"></i></div>
+            <div class="project-body">
+              <span class="project-tag">Dashboard</span>
+              <h5>Pulse — Analytics Console</h5>
+              <p>Real-time metrics dashboard with 20+ chart views and role-based access, built for a 6-person data team.
+              </p>
+              <div class="project-stack">
+                <span>Vue 3</span><span>D3.js</span><span>WebSocket</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6" data-reveal>
+          <div class="glass-card project-card h-100">
+            <div class="project-thumb thumb-3"><i class="bi bi-cup-hot"></i></div>
+            <div class="project-body">
+              <span class="project-tag">Marketing</span>
+              <h5>Kettle & Co — Brand Site</h5>
+              <p>Scroll-driven marketing site for a specialty roastery, with a CMS-editable menu and 98 Lighthouse
+                score.</p>
+              <div class="project-stack">
+                <span>HTML/CSS</span><span>GSAP</span><span>Netlify CMS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6" data-reveal>
+          <div class="glass-card project-card h-100">
+            <div class="project-thumb thumb-4"><i class="bi bi-chat-dots"></i></div>
+            <div class="project-body">
+              <span class="project-tag">SaaS</span>
+              <h5>Loopin — Team Chat</h5>
+              <p>Slack-style messaging UI with threads, presence and reactions, rebuilt for a 40% faster first paint.
+              </p>
+              <div class="project-stack">
+                <span>React</span><span>Zustand</span><span>Socket.io</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6" data-reveal>
+          <div class="glass-card project-card h-100">
+            <div class="project-thumb thumb-5"><i class="bi bi-map"></i></div>
+            <div class="project-body">
+              <span class="project-tag">Booking</span>
+              <h5>Wander — Trip Planner</h5>
+              <p>Interactive map-based itinerary builder with drag-to-reorder days and offline support.</p>
+              <div class="project-stack">
+                <span>Next.js</span><span>Mapbox GL</span><span>PWA</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6" data-reveal>
+          <div class="glass-card project-card h-100">
+            <div class="project-thumb thumb-6"><i class="bi bi-kanban"></i></div>
+            <div class="project-body">
+              <span class="project-tag">Productivity</span>
+              <h5>Ledge — Kanban Boards</h5>
+              <p>Drag-and-drop project boards with keyboard-accessible reordering and optimistic UI updates.</p>
+              <div class="project-stack">
+                <span>React</span><span>dnd-kit</span><span>Bootstrap 5</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+     EXPERIENCE / TIMELINE SECTION
+     ============================================================ -->
+  <section id="experience" class="section-pad section-alt">
+    <div class="container">
+      <div class="text-center mb-5" data-reveal>
+        <span class="section-eyebrow">My Path</span>
+        <h2 class="section-title">How I got here.</h2>
+      </div>
+
+      <div class="timeline">
+
+        <div class="timeline-item" data-reveal>
+          <div class="timeline-dot"></div>
+          <div class="glass-card timeline-card">
+            <span class="timeline-date">2026 — Present</span>
+            <h5>Certified Web Developer & Freelancer</h5>
+            <p>Earned my Level 3 Web Design and Development certificate from WIT Institute (NSDA certified). Right
+              now, I build fast, responsive websites and practical web apps using HTML, CSS, and JavaScript.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-reveal>
+          <div class="timeline-dot"></div>
+          <div class="glass-card timeline-card">
+            <span class="timeline-date">2025 — 2026</span>
+            <h5>Focused Web Training, UY Lab Academy</h5>
+            <p>Turned my hobby into a professional skill. I moved on from self-taught videos and took formal training to
+              learn professional coding standards and how to build websites the right way.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-reveal>
+          <div class="timeline-dot"></div>
+          <div class="glass-card timeline-card">
+            <span class="timeline-date">2023 — Present</span>
+            <h5>B.Sc. Honours in Physics, Govt. Kobi Nazrul College</h5>
+            <p>Studying Physics taught me how to solve hard problems and think logically. I use this same
+              problem-solving mindset every day when I write code, plan projects, and fix bugs.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-reveal>
+          <div class="timeline-dot"></div>
+          <div class="glass-card timeline-card">
+            <span class="timeline-date">2020 — 2022</span>
+            <h5>Early Steps & Finding My Path</h5>
+            <p>Discovered my interest in web development right after my SSC. I tried teaching myself online but realized
+              I needed a stronger academic base first. I hit pause on coding to focus on passing my HSC, which set me up
+              for future success.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+     CONTACT SECTION
+     ============================================================ -->
+  <section id="contact" class="section-pad">
+    <div class="container">
+      <div class="glass-card contact-panel" data-reveal>
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <span class="section-eyebrow"> Contact</span>
+            <h2 class="section-title">Got a project<br>worth building well?</h2>
+            <p class="section-text">
+              I take on a small number of freelance and contract engagements
+              each quarter. Tell me what you're building — I reply within a day.
+            </p>
+            <div class="contact-links">
+              <a href="mailto:kisarwar2020@gmail.com"><i class="bi bi-envelope-fill"></i> kisarwar2020@gmail.com</a>
+              <a href="#"><i class="bi bi-geo-alt-fill"></i> Dhaka, Bangladesh · Remote-friendly</a>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <form class="contact-form">
+              <div class="mb-3">
+                <label class="form-label">Name</label>
+                <input type="text" class="form-control glass-input" placeholder="Your name">
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control glass-input" placeholder="you@company.com">
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Project details</label>
+                <textarea class="form-control glass-input" rows="4" placeholder="What are you building?"></textarea>
+              </div>
+              <button  source="mailto:kisarwar2020@gmail.com"" type="button" class="btn btn-glass-primary w-100">Send message <i
+                  class="bi bi-send-fill"></i></button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+     FOOTER
+     ============================================================ -->
+  <footer class="footer-section">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+      <span class="brand-mark small">&lt;kamrul/&gt;</span>
+      <p class="mb-0 small text-muted-glass">© 2026 Kamrul Islam. Built with Bootstrap 5 &amp; a lot of glass.</p>
+      <div class="d-flex gap-3 fs-5">
+        <a href="#"><i class="bi bi-github"></i></a>
+        <a href="#"><i class="bi bi-linkedin"></i></a>
+        <a href="#"><i class="bi bi-twitter-x"></i></a>
+        <a href="#"><i class="bi bi-dribbble"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle (CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom script: 3D tilt + scroll reveal -->
+  <script src="script.js"></script>
+</body>
+
+</html>
